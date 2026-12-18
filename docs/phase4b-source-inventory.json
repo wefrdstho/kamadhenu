@@ -1,0 +1,365 @@
+{
+  "sourceAndScriptFiles": [
+    {
+      "path": "src\\app\\content.css",
+      "bytes": 18316,
+      "lines": 239,
+      "sha256": "43f0873e41fd175edff408c4a3af80b6eaf75dab277dd4a8d7c5753976d52412"
+    },
+    {
+      "path": "src\\app\\globals.css",
+      "bytes": 28481,
+      "lines": 1194,
+      "sha256": "bb5d126e4debad55549dc726445ddf508f01e3bd030e20a1cb622b63e8c3aef9"
+    },
+    {
+      "path": "src\\app\\icon.svg",
+      "bytes": 1195,
+      "lines": 10,
+      "sha256": "f6a685e0063a6fef292155d516430b40f17377f2645575794d19c7fb0cd0dd90"
+    },
+    {
+      "path": "src\\app\\layout.tsx",
+      "bytes": 1192,
+      "lines": 34,
+      "sha256": "130778d1a7f0afe2ff04fc402f219d82fdd3163525ebe65f692e4dab65018b57"
+    },
+    {
+      "path": "src\\app\\not-found.tsx",
+      "bytes": 643,
+      "lines": 15,
+      "sha256": "a939514de63ef063f71bd5ce178f15dfc3765edf74c81c92234fc1bac139ef4c"
+    },
+    {
+      "path": "src\\app\\page.tsx",
+      "bytes": 583,
+      "lines": 20,
+      "sha256": "6ede34b4af222b75ab821ea049bd47a7903b58405bf064f962f0b5fdd42cada2"
+    },
+    {
+      "path": "src\\app\\robots.ts",
+      "bytes": 313,
+      "lines": 8,
+      "sha256": "b7ff8f057068f2a1440fad36c0e4c58975302669199c39fb1054e30c320c23b2"
+    },
+    {
+      "path": "src\\app\\sitemap.ts",
+      "bytes": 462,
+      "lines": 11,
+      "sha256": "0b6f4bf91b8fa948aba514479307d485198f5d0e2639c8c861f6beabbbd30b8e"
+    },
+    {
+      "path": "src\\data\\about.ts",
+      "bytes": 1448,
+      "lines": 22,
+      "sha256": "e772bedb5ce3613681e9557360684cba7b4f1233ed842b8051e50d3e41e06546"
+    },
+    {
+      "path": "src\\data\\brand.ts",
+      "bytes": 273,
+      "lines": 9,
+      "sha256": "53b83e004b592f0ede07ffab602977bbfdc70ecbb5187bb65124b339acbb807f"
+    },
+    {
+      "path": "src\\data\\categories.ts",
+      "bytes": 842,
+      "lines": 22,
+      "sha256": "ffe8cffb60a3281a3479996a479913a1c704b4bd6cb83ed11f3221c13d3f937a"
+    },
+    {
+      "path": "src\\data\\films.ts",
+      "bytes": 998,
+      "lines": 28,
+      "sha256": "09b8b5ffb5071559946fafb2148e8e3921457e052901b240d915825a4c87fd5c"
+    },
+    {
+      "path": "src\\data\\home.ts",
+      "bytes": 451,
+      "lines": 15,
+      "sha256": "1c66dfd3a346d621b713854315afcd1cdfc24fb037c5add8593d1e2d17c820d2"
+    },
+    {
+      "path": "src\\data\\projects.ts",
+      "bytes": 3955,
+      "lines": 95,
+      "sha256": "39f88311c64ed617b33118e2e5d284f9dde0bd09f6a59150e7691e5dd0656695"
+    },
+    {
+      "path": "src\\data\\services.ts",
+      "bytes": 4289,
+      "lines": 75,
+      "sha256": "d55542ae45507eb680ceaa420067432e85e35f4d66c225f9c314a56202fbaa5c"
+    },
+    {
+      "path": "src\\data\\site.ts",
+      "bytes": 880,
+      "lines": 20,
+      "sha256": "29473148d0a49eaed682371c9da5e41eaf6e286d17d3b4f4efb94cdd30034d52"
+    },
+    {
+      "path": "src\\data\\studio.ts",
+      "bytes": 1166,
+      "lines": 35,
+      "sha256": "4fd00b67f6fae4a4612ad52ffd4bf4a2ab6c08c8ceddc852ce2bfaeeb92c5d0a"
+    },
+    {
+      "path": "src\\lib\\enquiry.ts",
+      "bytes": 3372,
+      "lines": 80,
+      "sha256": "f3f196e1b2ffbfebe3572541a2a4dfe357573400ed60a9725de4bcaeafa0f19e"
+    },
+    {
+      "path": "src\\lib\\metadata.ts",
+      "bytes": 860,
+      "lines": 22,
+      "sha256": "1bd5d1c47435df2168b4903dd25496185cd2928acc97065eba37edd16cd656d1"
+    },
+    {
+      "path": "src\\components\\brand\\brand.tsx",
+      "bytes": 839,
+      "lines": 18,
+      "sha256": "9976e3415b0d22c41114a36e9769ac8c610196741a6477b7b60ed0720532ccca"
+    },
+    {
+      "path": "src\\components\\contact\\enquiry-form.tsx",
+      "bytes": 8540,
+      "lines": 150,
+      "sha256": "c304c198c93ca3e9b3c340cb81b0a01a848ae6cc4d7dc4ec7eb9252d0f060a8c"
+    },
+    {
+      "path": "src\\components\\films\\film-presentation.tsx",
+      "bytes": 1967,
+      "lines": 38,
+      "sha256": "9fb5db716fdd99de2046f333bcb5d1d77d1db67d1c5e6af1dd8e0a15a0b3ddf4"
+    },
+    {
+      "path": "src\\components\\home\\about-enquiry.tsx",
+      "bytes": 1400,
+      "lines": 28,
+      "sha256": "510d7f86f5d250b40bd52985c0307c73da1c017b51a6a66ffd73b3ff13b8fb13"
+    },
+    {
+      "path": "src\\components\\home\\films.tsx",
+      "bytes": 953,
+      "lines": 23,
+      "sha256": "cd96c7f8c8e7acdece8e50775cd67999f6a95bf1a359def596e96b4edbf5e675"
+    },
+    {
+      "path": "src\\components\\home\\hero.tsx",
+      "bytes": 1693,
+      "lines": 42,
+      "sha256": "3401c0be54bed5e2bd2a947143c574e24e1966619d607936654b2e2a87d7953b"
+    },
+    {
+      "path": "src\\components\\home\\selected-work.tsx",
+      "bytes": 2599,
+      "lines": 34,
+      "sha256": "ad347555d09dcf17010a1eb4331473d2dcb92de63b58a8574b0cb4f9db79b6fb"
+    },
+    {
+      "path": "src\\components\\home\\services.tsx",
+      "bytes": 1420,
+      "lines": 36,
+      "sha256": "3d71686e44805b9ee28e76351d312b468d7160af5838a29afa2c3915216e908b"
+    },
+    {
+      "path": "src\\components\\layout\\asset-note.tsx",
+      "bytes": 538,
+      "lines": 11,
+      "sha256": "a7a0d98fb743e3b5baef3b2d0d21b90dc7e3c163c16b0d46bb5050b84d366cee"
+    },
+    {
+      "path": "src\\components\\layout\\footer.tsx",
+      "bytes": 1061,
+      "lines": 28,
+      "sha256": "7258348e62034cef96ea7067e9a3619ff6faa644ef78facf04626ee6fb60ce56"
+    },
+    {
+      "path": "src\\components\\layout\\header.tsx",
+      "bytes": 2725,
+      "lines": 68,
+      "sha256": "bb87e2a519e71db88541c3e99bbeb9bcc05334d53018b2a8a7697c7a96c4b717"
+    },
+    {
+      "path": "src\\components\\layout\\mobile-booking.tsx",
+      "bytes": 503,
+      "lines": 12,
+      "sha256": "cc41a4297a0c91b1824756ac9455c8febaa5a1ffa3dd3f2f330fe4195dd36a78"
+    },
+    {
+      "path": "src\\components\\lens\\camera-model.tsx",
+      "bytes": 8322,
+      "lines": 174,
+      "sha256": "55d51b3733fb28a173ad37c27ebad3ef3dbea56c6e8eb975bd8c38c3b34ad8f4"
+    },
+    {
+      "path": "src\\components\\lens\\lens-canvas.tsx",
+      "bytes": 4484,
+      "lines": 106,
+      "sha256": "d157fe7fc358b4bb04ac6744f0ba224bd0828162ae392ba6b9ea8b1f26fde562"
+    },
+    {
+      "path": "src\\components\\lens\\lens-experience.tsx",
+      "bytes": 7862,
+      "lines": 144,
+      "sha256": "80f26da0552d3bc0d5351c4ae070ad2028fb8777211f2ca07e40846e68c471d7"
+    },
+    {
+      "path": "src\\components\\lens\\lens-types.ts",
+      "bytes": 587,
+      "lines": 29,
+      "sha256": "b7b896bb1e6413eb1063a58bdc5ace96cfd855a8e7e0bb296162cac52664c622"
+    },
+    {
+      "path": "src\\components\\lens\\lens.css",
+      "bytes": 5532,
+      "lines": 67,
+      "sha256": "c668d5cbc7d6fac3c2e961ed64161c34086451a59678993b924469579b4a02ea"
+    },
+    {
+      "path": "src\\components\\lens\\through-the-lens.tsx",
+      "bytes": 146,
+      "lines": 6,
+      "sha256": "d8d68d979b6c47936e6c2fea56c16fb07ed5999f3efb0d2d204664efee763eb8"
+    },
+    {
+      "path": "src\\components\\lens\\use-lens-policy.ts",
+      "bytes": 1799,
+      "lines": 44,
+      "sha256": "ae60182161c9a28411d1a81987a0ae8ea5002e5b45fb5559d842ae818ea61448"
+    },
+    {
+      "path": "src\\components\\motion\\reveal.tsx",
+      "bytes": 1120,
+      "lines": 28,
+      "sha256": "cd6683dfd7d23acf1b740254f0e5cfbe367a72c4f576bd9ead2e2c268d298a61"
+    },
+    {
+      "path": "src\\components\\portfolio\\portfolio-browser.tsx",
+      "bytes": 3021,
+      "lines": 55,
+      "sha256": "7f8b086021b1bafb19ec167f93c18a64ea2acbc2e3f8affefc41a59c82f93841"
+    },
+    {
+      "path": "src\\components\\portfolio\\project-preview.tsx",
+      "bytes": 1196,
+      "lines": 27,
+      "sha256": "288a665b65319da5dec77ed4440b873e5fc4a40ac95ec9f27dbcdee68f6e739e"
+    },
+    {
+      "path": "src\\components\\ui\\arrow.tsx",
+      "bytes": 374,
+      "lines": 14,
+      "sha256": "ab8a92761b180e42bba0fe89076b0943a65c60b131c2b4218ea368d8990325b6"
+    },
+    {
+      "path": "src\\components\\ui\\enquiry-link.tsx",
+      "bytes": 470,
+      "lines": 17,
+      "sha256": "1dc42b98253ddbbfe5f2d7bab47d530a8582f245feb731e15f70218d63b711c7"
+    },
+    {
+      "path": "src\\components\\ui\\page-intro.tsx",
+      "bytes": 446,
+      "lines": 18,
+      "sha256": "c1b328f7ae8a6951cf0fb2bd0aaefb82f4a3a038ad30760a0d2d027baa7a2d8c"
+    },
+    {
+      "path": "src\\app\\about\\page.tsx",
+      "bytes": 2880,
+      "lines": 44,
+      "sha256": "690e75b9b0a37f2aa9c2caa4fce2018c35d99f390a2b515a15b15877adeb0691"
+    },
+    {
+      "path": "src\\app\\contact\\page.tsx",
+      "bytes": 2137,
+      "lines": 32,
+      "sha256": "ec9bee02188a62b26492731a465d7e754ff6dac383851928b0b9726859012bea"
+    },
+    {
+      "path": "src\\app\\films\\page.tsx",
+      "bytes": 910,
+      "lines": 16,
+      "sha256": "08d7cef0d3e96a09dde9fd263bb945cffe900077109bd584b138021abbbfbadd"
+    },
+    {
+      "path": "src\\app\\portfolio\\loading.tsx",
+      "bytes": 285,
+      "lines": 8,
+      "sha256": "29761acf3c307300e4342663b26cfd67f50a35be0345e1cc12bf808b50dd6adb"
+    },
+    {
+      "path": "src\\app\\portfolio\\page.tsx",
+      "bytes": 885,
+      "lines": 16,
+      "sha256": "0e468cb5b152f8ea4e3217a1a60615b8d3b184ad9da843137850a498138b5761"
+    },
+    {
+      "path": "src\\app\\services\\page.tsx",
+      "bytes": 2966,
+      "lines": 46,
+      "sha256": "59579fa1ed1ceb88d8c8799c9f558b5432e8adf68d98c2cd70c0698945223e49"
+    },
+    {
+      "path": "src\\app\\portfolio\\[slug]\\page.tsx",
+      "bytes": 3633,
+      "lines": 76,
+      "sha256": "b97bce83dbf83ebfbffab0f56309c12d108518551b14061e7702fa5c7e8d69e4"
+    },
+    {
+      "path": "scripts\\accessibility-browser-check.mjs",
+      "bytes": 1369,
+      "lines": 18,
+      "sha256": "7fd31a94c9eee66248c7d22ffa221fbb3ccca9b1015f13289efea53723106b91"
+    },
+    {
+      "path": "scripts\\browser-check.mjs",
+      "bytes": 29151,
+      "lines": 410,
+      "sha256": "28d104321b04d3823e3a87a23ab4de26b4547867901167ee4c35edcb01e91b30"
+    },
+    {
+      "path": "scripts\\lens-browser-check.mjs",
+      "bytes": 20650,
+      "lines": 270,
+      "sha256": "aed8259bd6f65715721f6cffa9e0ed2dc0358467df0b4c9c4bbf3ab3d26e6f37"
+    },
+    {
+      "path": "scripts\\normalise-export.mjs",
+      "bytes": 1501,
+      "lines": 32,
+      "sha256": "a1c771e0f7806289bfb00b4a6258642d5585a45dfc2875f09d69f4d16fc1d40a"
+    },
+    {
+      "path": "scripts\\prepare-brand.mjs",
+      "bytes": 212,
+      "lines": 3,
+      "sha256": "c70e57cba6c3ce62d267d3fb373b5787eb75cf91f8c37e2fbfa7a5c300e6fb0f"
+    },
+    {
+      "path": "scripts\\prepare-media.mjs",
+      "bytes": 216,
+      "lines": 3,
+      "sha256": "a025d28b89fafbf9c7113ce34fdd51c49be01e979cd70f59dab6732f198540fc"
+    },
+    {
+      "path": "scripts\\preview.mjs",
+      "bytes": 1706,
+      "lines": 36,
+      "sha256": "adc822a85ccf4a1e7433df22ec27e47f3beeeb5e28588457d108b010beb4a0bd"
+    },
+    {
+      "path": "scripts\\quality-browser-check.mjs",
+      "bytes": 6782,
+      "lines": 65,
+      "sha256": "018f19a004f22c708bdf945fa3a9a614078100ed88040f810dff5cddff186f54"
+    },
+    {
+      "path": "scripts\\test-enquiry.mjs",
+      "bytes": 4006,
+      "lines": 58,
+      "sha256": "657ba49d3adfd32fd5e6c61368767190034a4027887a3f29ec74062d1721acad"
+    }
+  ],
+  "method": "Source tree inventory, core flows read directly; cross-cutting URL, event, storage, secrets and browser review. This is not proof of exhaustive correctness."
+}

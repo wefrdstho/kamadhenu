@@ -1,0 +1,9 @@
+# Phase 4A proposal — recorded before implementation
+
+Audit: reviewed AGENTS.md, architecture/design-system and Phase 3D verification, current desktop screenshot, homepage, project data, film presentation, portfolio CSS, dependencies and lens styles. Earlier verification remains historical context. The Phase 4A user request authorizes extending the former Phase 3D stop boundary.
+
+Observed weaknesses: large headline/empty hero band delays photography; two equal portrait work cards make pre-wedding secondary; long blank lens copy reservation dominates the lower-page rhythm; film poster and work gallery repeat similar rectangular treatments. Only three licensed demo photographs and two concepts exist, so avoid invented content or more repeated stock blocks.
+
+Proposal: reduce hero heading scale and use a deliberate side-by-side heading/introduction above a broader photograph; promote existing pre-wedding concept into a wide landscape lead with asymmetric text, retaining wedding as a secondary editorial row. Use shared typed project data and real project/enquiry links. Refine existing portfolio proportions, captions/focus feedback and project galleries. Keep film poster wide and clearly nonplayable. Tighten lens reservation only while preserving activation height stability, keep geometry and control system unchanged. Add a small reusable one-shot IntersectionObserver reveal with visible server HTML, no hidden content, reduced-motion opt-out and cleanup. No GSAP or dependency. Retain native scroll and explicit scene activation.
+
+Verification: establish unchanged lint/typecheck/build/enquiry/browser baseline before code. Extend widths to 320,360,390,768,1024,1440,1920; preserve regression/lens checks. Capture homepage sections and portfolio at desktop/mobile, check reveal/reduced-motion/links, review screenshots, report software-renderer limits. No deploy/indexing change; stop after Phase 4A.

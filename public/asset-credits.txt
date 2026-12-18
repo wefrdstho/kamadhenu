@@ -1,0 +1,12 @@
+KAMADHENU PHOTOGRAPHY STUDIO — DEMO ASSET CREDITS
+
+These are stock mood references, not studio projects or endorsements.
+License: https://unsplash.com/license
+
+hero.jpg: https://images.unsplash.com/photo-1519741497674-611481863552
+wedding.jpg: https://images.unsplash.com/photo-1511285560929-80b456fea0bc
+couple.jpg: https://images.unsplash.com/photo-1532712938310-34cb3982ef74
+
+Replace photos in public/images and update paths and alt descriptions in src/data/projects.ts, src/data/films.ts and the hero/film components. Project names and copy are illustrative. No video has been supplied. Enquiry validation/review is local; WhatsApp handoff requires a verified studio number and a separate user action. No booking is confirmed.
+
+hero.webp: local WebP delivery derivative of hero.jpg above; same Unsplash source and demo status.

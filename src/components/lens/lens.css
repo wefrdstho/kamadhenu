@@ -1,0 +1,67 @@
+.through-lens { padding-block: 100px; }
+.lens-heading-line { display: flex; justify-content: space-between; gap: 24px; padding-bottom: 24px; margin-bottom: 36px; border-bottom: 1px solid var(--color-rule); }
+.lens-heading-line > span:last-child { color: var(--color-muted); font-size: 10px; letter-spacing: .12em; line-height: 1.8; }
+.through-lens-grid { display: grid; grid-template-columns: 1.13fr 1fr; gap: 7%; align-items: center; }
+.lens-stage { position: relative; aspect-ratio: 1.08; background: #141710; overflow: hidden; isolation: isolate; }
+.lens-still, .lens-runtime, .lens-photo-reveal { position: absolute; inset: 0; }
+.lens-still img, .lens-photo-reveal img { object-fit: cover; object-position: 50% 62%; filter: saturate(.65) brightness(.8); }
+.lens-still-frame { position: absolute; inset: 8%; border: 1px solid rgba(241,237,227,.4); }
+.lens-still-frame::before, .lens-still-frame::after { content: ""; position: absolute; width: 40px; height: 40px; border-color: var(--color-champagne); border-style: solid; }
+.lens-still-frame::before { left: -1px; top: -1px; border-width: 1px 0 0 1px; }
+.lens-still-frame::after { right: -1px; bottom: -1px; border-width: 0 1px 1px 0; }
+.lens-runtime { opacity: 0; transition: opacity .4s ease; }
+.lens-runtime[data-ready="true"] { opacity: 1; }
+.lens-webgl { pointer-events: none; }
+.lens-photo-reveal { z-index: 1; pointer-events: none; clip-path: circle(calc(var(--photo-reveal, 0) * 76%) at 50% 50%); transition: clip-path .7s cubic-bezier(.2,.7,.25,1); }
+.lens-stage-caption { display: flex; justify-content: space-between; gap: 16px; position: absolute; z-index: 2; top: 20px; left: 20px; right: 20px; color: var(--color-ivory); font-size: 9px; letter-spacing: .1em; line-height: 1.8; pointer-events: none; }
+.lens-stage-caption > span:first-child { background: rgba(17,18,16,.7); padding: 4px 8px; }
+.lens-toggle { position: absolute; z-index: 3; bottom: 20px; left: 20px; display: inline-flex; justify-content: space-between; align-items: center; gap: 36px; min-height: 46px; padding: 12px 18px; border: 1px solid var(--color-champagne); color: var(--color-ivory); background: #161a13; font-size: 12px; cursor: pointer; }
+.lens-toggle:hover { background: #30352a; }
+.lens-toggle span { color: var(--color-champagne); font-size: 18px; }
+.through-lens-copy > .eyebrow { margin-bottom: 24px; }
+.through-lens-copy > p:not(.eyebrow) { max-width: 390px; color: var(--color-muted); font-size: 13px; line-height: 1.9; margin-top: 24px; }
+.through-lens-copy .lens-mode-note { min-height: 48px; font-size: 12px; }
+.lens-controls { margin-top: 24px; }
+.lens-chapters { display: grid; grid-template-columns: 1fr 1fr 1fr; border-block: 1px solid var(--color-rule); }
+.lens-chapters button { display: flex; flex-direction: column; gap: 9px; padding: 14px 8px; min-height: 68px; background: transparent; border: 0; border-bottom: 1px solid transparent; font-size: 11px; text-align: left; color: var(--color-muted); cursor: pointer; }
+.lens-chapters button span { font-size: 10px; color: var(--color-champagne); }
+.lens-chapters button[aria-pressed="true"] { color: var(--color-ivory); border-bottom-color: var(--color-champagne); background: var(--color-surface); }
+.lens-controls input { display: block; width: 100%; height: 44px; accent-color: var(--color-champagne); cursor: pointer; margin-block: 12px 4px; }
+.lens-controls input:focus-visible { outline: 2px solid var(--color-champagne); outline-offset: 4px; }
+.lens-controls > p { color: var(--color-muted); font-size: 12px; line-height: 1.9; min-height: 68px; }
+.lens-story-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; }
+.through-lens-copy > .lens-demo-note { font-size: 10px !important; padding-top: 20px; border-top: 1px solid var(--color-rule); margin-top: 24px; }
+@media (min-width: 760px) {
+  /* Reserve control space even before activation, keeping surrounding sections steady. */
+  .through-lens-copy { min-height: 800px; display: flex; flex-direction: column; justify-content: flex-start; }
+  .through-lens[data-lens-mode="interactive"] .through-lens-copy { justify-content: flex-start; }
+  .lens-stage { min-height: 420px; }
+}
+@media (max-width: 1099px) and (min-width: 760px) {
+  .through-lens-grid { grid-template-columns: 1fr; gap: 40px; }
+  .lens-stage { aspect-ratio: 1.65; }
+  .through-lens-copy { min-height: 740px; max-width: 680px; }
+}
+@media (max-width: 759px) {
+  .through-lens { padding-block: 60px; }
+  .through-lens-grid { grid-template-columns: 1fr; gap: 36px; }
+  .lens-heading-line { margin-bottom: 28px; }
+  .lens-heading-line > span:last-child { display: none; }
+  .lens-heading-line .eyebrow { font-size: 9px; }
+  .lens-stage { aspect-ratio: 4/4.5; }
+  .lens-stage-caption { left: 14px; right: 14px; top: 14px; font-size: 8px; }
+  .through-lens-copy > p:not(.eyebrow) { max-width: none; font-size: 12px; }
+  .through-lens-copy .lens-mode-note { min-height: 0; }
+  .lens-story-links { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lens-runtime, .lens-photo-reveal { transition: none; }
+}
+/* Phase 4A integration only: scene geometry and lifecycle stay unchanged. */
+.through-lens { padding-block: 64px; }
+.lens-stage { background: var(--color-canvas); }
+.lens-toggle { background: var(--color-canvas); transition: background .2s, color .2s; }
+.lens-toggle:hover { background: var(--color-burgundy); color: var(--color-champagne); }
+@media (min-width: 1100px) {
+  .through-lens-copy { min-height: 760px; }
+}

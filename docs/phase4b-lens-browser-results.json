@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "checks": [
+    "Sitemap includes all eight public routes",
+    "Unknown project returns HTTP 404",
+    "Static preview never accepts form POSTs",
+    "Demo robots disallows indexing",
+    "desktop/: named controls, unique ids and safe links",
+    "desktop/: AX controls have names",
+    "desktop/portfolio/: named controls, unique ids and safe links",
+    "desktop/portfolio/: AX controls have names",
+    "desktop/contact/: named controls, unique ids and safe links",
+    "desktop/contact/: AX controls have names",
+    "mobile-lab/: named controls, unique ids and safe links",
+    "mobile-lab/: AX controls have names",
+    "mobile-lab/portfolio/: named controls, unique ids and safe links",
+    "mobile-lab/portfolio/: AX controls have names",
+    "mobile-lab/contact/: named controls, unique ids and safe links",
+    "mobile-lab/contact/: AX controls have names",
+    "Text contrast f5ede0/0c0b0e",
+    "Text contrast d9b76f/0c0b0e",
+    "Text contrast bfb3b1/0c0b0e",
+    "Text contrast f5ede0/35151d",
+    "Text contrast d9b76f/35151d",
+    "Text contrast bfb3b1/35151d",
+    "Text contrast f5ede0/1c171b",
+    "Text contrast d9b76f/1c171b",
+    "Text contrast bfb3b1/1c171b",
+    "Lens: zero contexts before opt-in",
+    "Lens: one live canvas and one context",
+    "Lens: decorative canvas stays out of keyboard/AT navigation",
+    "Lens: activation preserves section dimensions",
+    "Lens: runtime is lazy loaded after opt-in",
+    "Lens: pointer tilt is bounded",
+    "Lens: focus chapter keyboard activation",
+    "Lens: story exposes existing photography without blocking links",
+    "Lens: progression is reversible with native keyboard control",
+    "Lens: demand rendering stops after settling",
+    "Lens: offscreen scene stops rendering",
+    "Lens: hidden document stops rendering",
+    "Lens: preference change immediately restores a static composition",
+    "Lens: preference restoration creates one visible scene",
+    "Lens: context loss leaves a complete static fallback",
+    "Lens: one canvas on route mount 0",
+    "Lens: context released after route change 0",
+    "Lens: return home does not auto-mount a duplicate context 0",
+    "Lens: one canvas on route mount 1",
+    "Lens: context released after route change 1",
+    "Lens: return home does not auto-mount a duplicate context 1",
+    "Lens: one canvas on route mount 2",
+    "Lens: context released after route change 2",
+    "Lens: return home does not auto-mount a duplicate context 2",
+    "Lens: existing hero links remain usable",
+    "Lens: tablet uses simplified quality",
+    "Lens: mobile has no canvas or activation control",
+    "Lens: mobile does not fetch optional scene engine chunks",
+    "Lens: reduced motion stays static with normal navigation",
+    "Lens: no-webgl never creates a context",
+    "Lens: data-saver never creates a context",
+    "Lens: low-memory never creates a context",
+    "Lens: denied WebGL context is caught without a blank canvas",
+    "Missing project renders useful custom 404",
+    "All discovered internal links resolve",
+    "No uncaught JavaScript exceptions",
+    "No hydration errors",
+    "No unexpected missing assets or requests",
+    "No third-party page requests",
+    "Enquiry never submits or leaks fixture data in a request"
+  ],
+  "results": [],
+  "runtimeErrors": [],
+  "hydrationErrors": [],
+  "failedResponses": [
+    {
+      "url": "http://127.0.0.1:60662/portfolio/not-a-project/",
+      "status": 404
+    }
+  ],
+  "browserWarnings": [
+    {
+      "level": "warning",
+      "text": "The resource http://127.0.0.1:60662/_next/static/chunks/0tkao33_fjrox.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x3cec0061fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x3cec0061fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x3cec0061fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x3cec0061fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    },
+    {
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "internalLinksChecked": [],
+  "externalPageRequests": 0,
+  "note": "Synthetic enquiry fixtures only. No WhatsApp page opened or message sent."
+}

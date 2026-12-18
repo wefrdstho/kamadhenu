@@ -1,0 +1,145 @@
+{
+  "method": "Same-position browser captures with text transparent/black/white; sample original background at >=90% opaque glyph pixels, actual rendered photos/shading preserved. Not a full WCAG audit.",
+  "results": [
+    {
+      "width": 390,
+      "selector": ".hero-image-copy .eyebrow",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 4.260790081602357,
+      "opaqueGlyphPixels": 361,
+      "passes": false
+    },
+    {
+      "width": 390,
+      "selector": ".hero-image-copy p",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 25,
+      "threshold": 3,
+      "minimumSampledRatio": 7.208811248615608,
+      "opaqueGlyphPixels": 2742,
+      "passes": true
+    },
+    {
+      "width": 390,
+      "selector": ".hero-visual > figcaption",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 12.172807507994097,
+      "opaqueGlyphPixels": 466,
+      "passes": true
+    },
+    {
+      "width": 390,
+      "selector": ".hero-stamp span",
+      "color": "rgb(12, 11, 14)",
+      "fontSize": 15,
+      "threshold": 4.5,
+      "minimumSampledRatio": 16.892703530623265,
+      "opaqueGlyphPixels": 617,
+      "passes": true
+    },
+    {
+      "width": 390,
+      "selector": ".enquiry-section .text-link",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 14.159159678591196,
+      "opaqueGlyphPixels": 207,
+      "passes": true
+    },
+    {
+      "width": 390,
+      "selector": ".film-status",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 15.989970992090095,
+      "opaqueGlyphPixels": 325,
+      "passes": true
+    },
+    {
+      "width": 390,
+      "selector": ".film-caption",
+      "color": "rgb(191, 179, 177)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 7.990040164700515,
+      "opaqueGlyphPixels": 731,
+      "passes": true
+    },
+    {
+      "width": 1440,
+      "selector": ".hero-image-copy .eyebrow",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 16.57569407379345,
+      "opaqueGlyphPixels": 368,
+      "passes": true
+    },
+    {
+      "width": 1440,
+      "selector": ".hero-image-copy p",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 37.44,
+      "threshold": 3,
+      "minimumSampledRatio": 16.024425233121317,
+      "opaqueGlyphPixels": 5821,
+      "passes": true
+    },
+    {
+      "width": 1440,
+      "selector": ".hero-visual > figcaption",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 17.171184765172175,
+      "opaqueGlyphPixels": 462,
+      "passes": true
+    },
+    {
+      "width": 1440,
+      "selector": ".hero-stamp span",
+      "color": "rgb(12, 11, 14)",
+      "fontSize": 19,
+      "threshold": 4.5,
+      "minimumSampledRatio": 16.892703530623265,
+      "opaqueGlyphPixels": 891,
+      "passes": true
+    },
+    {
+      "width": 1440,
+      "selector": ".enquiry-section .text-link",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 11,
+      "threshold": 4.5,
+      "minimumSampledRatio": 14.159159678591196,
+      "opaqueGlyphPixels": 275,
+      "passes": true
+    },
+    {
+      "width": 1440,
+      "selector": ".film-status",
+      "color": "rgb(245, 237, 224)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 15.989970992090095,
+      "opaqueGlyphPixels": 325,
+      "passes": true
+    },
+    {
+      "width": 1440,
+      "selector": ".film-caption",
+      "color": "rgb(191, 179, 177)",
+      "fontSize": 10,
+      "threshold": 4.5,
+      "minimumSampledRatio": 9.664140644620746,
+      "opaqueGlyphPixels": 726,
+      "passes": true
+    }
+  ]
+}

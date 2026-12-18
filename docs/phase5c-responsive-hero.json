@@ -1,0 +1,46 @@
+[
+  {
+    "width": 390,
+    "dpr": 1,
+    "expected": "hero-900.webp",
+    "src": "http://127.0.0.1:60944/images/hero-900.webp",
+    "priority": "high",
+    "box": {
+      "width": 375,
+      "height": 257.390625
+    }
+  },
+  {
+    "width": 390,
+    "dpr": 2,
+    "expected": "hero.webp",
+    "src": "http://127.0.0.1:60944/images/hero.webp",
+    "priority": "high",
+    "box": {
+      "width": 375,
+      "height": 257.390625
+    }
+  },
+  {
+    "width": 768,
+    "dpr": 1,
+    "expected": "hero-900.webp",
+    "src": "http://127.0.0.1:60944/images/hero-900.webp",
+    "priority": "high",
+    "box": {
+      "width": 753,
+      "height": 470
+    }
+  },
+  {
+    "width": 1440,
+    "dpr": 1,
+    "expected": "hero.webp",
+    "src": "http://127.0.0.1:60944/images/hero.webp",
+    "priority": "high",
+    "box": {
+      "width": 1425,
+      "height": 650
+    }
+  }
+]

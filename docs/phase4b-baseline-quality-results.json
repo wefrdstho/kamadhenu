@@ -1,0 +1,1694 @@
+{
+  "environment": "Local static preview, headless Chrome / SwiftShader, cold browser cache, lab measurements only",
+  "loads": [
+    {
+      "profile": "desktop",
+      "route": "/",
+      "configuration": {
+        "width": 1440,
+        "cpuSlowdown": 1,
+        "latencyMs": 0,
+        "downloadBytesPerSecond": null
+      },
+      "metrics": {
+        "lcp": null,
+        "cls": 0,
+        "events": [],
+        "supported": [
+          "element",
+          "event",
+          "first-input",
+          "interaction-contentful-paint",
+          "largest-contentful-paint",
+          "layout-shift",
+          "long-animation-frame",
+          "longtask",
+          "mark",
+          "measure",
+          "navigation",
+          "paint",
+          "resource",
+          "soft-navigation",
+          "visibility-state"
+        ]
+      },
+      "resources": [
+        {
+          "path": "/images/hero.jpg",
+          "type": "link",
+          "transfer": 220013,
+          "encoded": 219713,
+          "decoded": 219713
+        },
+        {
+          "path": "/_next/static/chunks/02hcv2wu833dg.css",
+          "type": "link",
+          "transfer": 45668,
+          "encoded": 45368,
+          "decoded": 45368
+        },
+        {
+          "path": "/_next/static/chunks/0tkao33_fjrox.css",
+          "type": "link",
+          "transfer": 4947,
+          "encoded": 4647,
+          "decoded": 4647
+        },
+        {
+          "path": "/_next/static/chunks/1pcw6gskne7pf.js",
+          "type": "link",
+          "transfer": 5900,
+          "encoded": 5600,
+          "decoded": 5600
+        },
+        {
+          "path": "/_next/static/chunks/1d-3ziz_810o8.js",
+          "type": "script",
+          "transfer": 34822,
+          "encoded": 34522,
+          "decoded": 34522
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "type": "script",
+          "transfer": 10274,
+          "encoded": 9974,
+          "decoded": 9974
+        },
+        {
+          "path": "/_next/static/chunks/3b7v8xei-k6e1.js",
+          "type": "script",
+          "transfer": 164878,
+          "encoded": 164578,
+          "decoded": 164578
+        },
+        {
+          "path": "/_next/static/chunks/092r-mewpaf3q.js",
+          "type": "script",
+          "transfer": 229352,
+          "encoded": 229052,
+          "decoded": 229052
+        },
+        {
+          "path": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "type": "script",
+          "transfer": 14294,
+          "encoded": 13994,
+          "decoded": 13994
+        },
+        {
+          "path": "/_next/static/chunks/2_ybuz0-35-o4.js",
+          "type": "script",
+          "transfer": 26346,
+          "encoded": 26046,
+          "decoded": 26046
+        },
+        {
+          "path": "/_next/static/chunks/22jodwhz-njmq.js",
+          "type": "script",
+          "transfer": 7830,
+          "encoded": 7530,
+          "decoded": 7530
+        },
+        {
+          "path": "/icon.svg",
+          "type": "other",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        }
+      ],
+      "navigation": [
+        {
+          "transfer": 37639,
+          "encoded": 37339,
+          "domContentLoaded": 31.5999999998603,
+          "load": 86.30000000004657
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "route": "/portfolio/",
+      "configuration": {
+        "width": 1440,
+        "cpuSlowdown": 1,
+        "latencyMs": 0,
+        "downloadBytesPerSecond": null
+      },
+      "metrics": {
+        "lcp": {
+          "ms": 1160,
+          "element": "H1",
+          "url": ""
+        },
+        "cls": 0,
+        "events": [],
+        "supported": [
+          "element",
+          "event",
+          "first-input",
+          "interaction-contentful-paint",
+          "largest-contentful-paint",
+          "layout-shift",
+          "long-animation-frame",
+          "longtask",
+          "mark",
+          "measure",
+          "navigation",
+          "paint",
+          "resource",
+          "soft-navigation",
+          "visibility-state"
+        ]
+      },
+      "resources": [
+        {
+          "path": "/_next/static/chunks/02hcv2wu833dg.css",
+          "type": "link",
+          "transfer": 45668,
+          "encoded": 45368,
+          "decoded": 45368
+        },
+        {
+          "path": "/_next/static/chunks/1pcw6gskne7pf.js",
+          "type": "link",
+          "transfer": 5900,
+          "encoded": 5600,
+          "decoded": 5600
+        },
+        {
+          "path": "/_next/static/chunks/1d-3ziz_810o8.js",
+          "type": "script",
+          "transfer": 34822,
+          "encoded": 34522,
+          "decoded": 34522
+        },
+        {
+          "path": "/_next/static/chunks/092r-mewpaf3q.js",
+          "type": "script",
+          "transfer": 229352,
+          "encoded": 229052,
+          "decoded": 229052
+        },
+        {
+          "path": "/_next/static/chunks/3b7v8xei-k6e1.js",
+          "type": "script",
+          "transfer": 164878,
+          "encoded": 164578,
+          "decoded": 164578
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "type": "script",
+          "transfer": 10274,
+          "encoded": 9974,
+          "decoded": 9974
+        },
+        {
+          "path": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "type": "script",
+          "transfer": 14294,
+          "encoded": 13994,
+          "decoded": 13994
+        },
+        {
+          "path": "/_next/static/chunks/2_ybuz0-35-o4.js",
+          "type": "script",
+          "transfer": 26346,
+          "encoded": 26046,
+          "decoded": 26046
+        },
+        {
+          "path": "/_next/static/chunks/3p4-9ss5bfb3o.js",
+          "type": "script",
+          "transfer": 4792,
+          "encoded": 4492,
+          "decoded": 4492
+        },
+        {
+          "path": "/icon.svg",
+          "type": "other",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/brand/kamadhenu-emblem-small.svg",
+          "type": "img",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/images/couple.jpg",
+          "type": "img",
+          "transfer": 55506,
+          "encoded": 55206,
+          "decoded": 55206
+        },
+        {
+          "path": "/images/wedding.jpg",
+          "type": "img",
+          "transfer": 127870,
+          "encoded": 127570,
+          "decoded": 127570
+        },
+        {
+          "path": "/brand/kamadhenu-emblem.svg",
+          "type": "img",
+          "transfer": 2503,
+          "encoded": 2203,
+          "decoded": 2203
+        },
+        {
+          "path": "/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/portfolio/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/films/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/services/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 518,
+          "encoded": 218,
+          "decoded": 218
+        },
+        {
+          "path": "/portfolio/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 517,
+          "encoded": 217,
+          "decoded": 217
+        },
+        {
+          "path": "/films/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 512,
+          "encoded": 212,
+          "decoded": 212
+        },
+        {
+          "path": "/services/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 515,
+          "encoded": 215,
+          "decoded": 215
+        },
+        {
+          "path": "/_next/static/chunks/0tkao33_fjrox.css",
+          "type": "link",
+          "transfer": 4947,
+          "encoded": 4647,
+          "decoded": 4647
+        },
+        {
+          "path": "/about/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/contact/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/portfolio/a-quiet-promise/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/portfolio/where-we-begin/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/about/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 512,
+          "encoded": 212,
+          "decoded": 212
+        },
+        {
+          "path": "/contact/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 514,
+          "encoded": 214,
+          "decoded": 214
+        },
+        {
+          "path": "/portfolio/a-quiet-promise/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 617,
+          "encoded": 317,
+          "decoded": 317
+        },
+        {
+          "path": "/portfolio/where-we-begin/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 616,
+          "encoded": 316,
+          "decoded": 316
+        },
+        {
+          "path": "/__next.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 17638,
+          "encoded": 17338,
+          "decoded": 17338
+        },
+        {
+          "path": "/portfolio/__next.portfolio.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 10576,
+          "encoded": 10276,
+          "decoded": 10276
+        },
+        {
+          "path": "/films/__next.films.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 9164,
+          "encoded": 8864,
+          "decoded": 8864
+        },
+        {
+          "path": "/services/__next.services.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 22949,
+          "encoded": 22649,
+          "decoded": 22649
+        },
+        {
+          "path": "/_next/static/chunks/22jodwhz-njmq.js",
+          "type": "script",
+          "transfer": 7830,
+          "encoded": 7530,
+          "decoded": 7530
+        },
+        {
+          "path": "/about/__next.about.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 11759,
+          "encoded": 11459,
+          "decoded": 11459
+        },
+        {
+          "path": "/contact/__next.contact.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 8883,
+          "encoded": 8583,
+          "decoded": 8583
+        },
+        {
+          "path": "/portfolio/a-quiet-promise/__next.portfolio.$d$slug.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 13341,
+          "encoded": 13041,
+          "decoded": 13041
+        },
+        {
+          "path": "/portfolio/where-we-begin/__next.portfolio.$d$slug.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 13292,
+          "encoded": 12992,
+          "decoded": 12992
+        },
+        {
+          "path": "/_next/static/chunks/179f-_vejxhjg.js",
+          "type": "script",
+          "transfer": 8964,
+          "encoded": 8664,
+          "decoded": 8664
+        },
+        {
+          "path": "/_next/static/chunks/2-o1z_0f6oftb.js",
+          "type": "script",
+          "transfer": 1071,
+          "encoded": 771,
+          "decoded": 771
+        }
+      ],
+      "navigation": [
+        {
+          "transfer": 24548,
+          "encoded": 24248,
+          "domContentLoaded": 31.800000000046566,
+          "load": 53.60000000009313
+        }
+      ],
+      "sampledInteractionEvents": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/contact/",
+      "configuration": {
+        "width": 1440,
+        "cpuSlowdown": 1,
+        "latencyMs": 0,
+        "downloadBytesPerSecond": null
+      },
+      "metrics": {
+        "lcp": {
+          "ms": 276,
+          "element": "H1",
+          "url": ""
+        },
+        "cls": 0,
+        "events": [],
+        "supported": [
+          "element",
+          "event",
+          "first-input",
+          "interaction-contentful-paint",
+          "largest-contentful-paint",
+          "layout-shift",
+          "long-animation-frame",
+          "longtask",
+          "mark",
+          "measure",
+          "navigation",
+          "paint",
+          "resource",
+          "soft-navigation",
+          "visibility-state"
+        ]
+      },
+      "resources": [
+        {
+          "path": "/_next/static/chunks/02hcv2wu833dg.css",
+          "type": "link",
+          "transfer": 45668,
+          "encoded": 45368,
+          "decoded": 45368
+        },
+        {
+          "path": "/_next/static/chunks/1pcw6gskne7pf.js",
+          "type": "link",
+          "transfer": 5900,
+          "encoded": 5600,
+          "decoded": 5600
+        },
+        {
+          "path": "/_next/static/chunks/1d-3ziz_810o8.js",
+          "type": "script",
+          "transfer": 34822,
+          "encoded": 34522,
+          "decoded": 34522
+        },
+        {
+          "path": "/_next/static/chunks/092r-mewpaf3q.js",
+          "type": "script",
+          "transfer": 229352,
+          "encoded": 229052,
+          "decoded": 229052
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "type": "script",
+          "transfer": 10274,
+          "encoded": 9974,
+          "decoded": 9974
+        },
+        {
+          "path": "/_next/static/chunks/3b7v8xei-k6e1.js",
+          "type": "script",
+          "transfer": 164878,
+          "encoded": 164578,
+          "decoded": 164578
+        },
+        {
+          "path": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "type": "script",
+          "transfer": 14294,
+          "encoded": 13994,
+          "decoded": 13994
+        },
+        {
+          "path": "/_next/static/chunks/2_ybuz0-35-o4.js",
+          "type": "script",
+          "transfer": 26346,
+          "encoded": 26046,
+          "decoded": 26046
+        },
+        {
+          "path": "/_next/static/chunks/179f-_vejxhjg.js",
+          "type": "script",
+          "transfer": 8964,
+          "encoded": 8664,
+          "decoded": 8664
+        },
+        {
+          "path": "/brand/kamadhenu-emblem-small.svg",
+          "type": "img",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/brand/kamadhenu-emblem.svg",
+          "type": "img",
+          "transfer": 2503,
+          "encoded": 2203,
+          "decoded": 2203
+        },
+        {
+          "path": "/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/portfolio/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/films/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/services/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/icon.svg",
+          "type": "other",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 518,
+          "encoded": 218,
+          "decoded": 218
+        },
+        {
+          "path": "/portfolio/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 517,
+          "encoded": 217,
+          "decoded": 217
+        },
+        {
+          "path": "/films/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 512,
+          "encoded": 212,
+          "decoded": 212
+        },
+        {
+          "path": "/services/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 515,
+          "encoded": 215,
+          "decoded": 215
+        },
+        {
+          "path": "/_next/static/chunks/0tkao33_fjrox.css",
+          "type": "link",
+          "transfer": 4947,
+          "encoded": 4647,
+          "decoded": 4647
+        },
+        {
+          "path": "/about/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/contact/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/__next.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 17638,
+          "encoded": 17338,
+          "decoded": 17338
+        },
+        {
+          "path": "/portfolio/__next.portfolio.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 10576,
+          "encoded": 10276,
+          "decoded": 10276
+        },
+        {
+          "path": "/about/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 512,
+          "encoded": 212,
+          "decoded": 212
+        },
+        {
+          "path": "/contact/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 514,
+          "encoded": 214,
+          "decoded": 214
+        },
+        {
+          "path": "/_next/static/chunks/22jodwhz-njmq.js",
+          "type": "script",
+          "transfer": 7830,
+          "encoded": 7530,
+          "decoded": 7530
+        },
+        {
+          "path": "/films/__next.films.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 9164,
+          "encoded": 8864,
+          "decoded": 8864
+        },
+        {
+          "path": "/_next/static/chunks/3p4-9ss5bfb3o.js",
+          "type": "script",
+          "transfer": 4792,
+          "encoded": 4492,
+          "decoded": 4492
+        },
+        {
+          "path": "/services/__next.services.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 22949,
+          "encoded": 22649,
+          "decoded": 22649
+        },
+        {
+          "path": "/about/__next.about.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 11759,
+          "encoded": 11459,
+          "decoded": 11459
+        },
+        {
+          "path": "/contact/__next.contact.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 8883,
+          "encoded": 8583,
+          "decoded": 8583
+        }
+      ],
+      "navigation": [
+        {
+          "transfer": 18882,
+          "encoded": 18582,
+          "domContentLoaded": 18.9000000001397,
+          "load": 52
+        }
+      ]
+    },
+    {
+      "profile": "mobile-lab",
+      "route": "/",
+      "configuration": {
+        "width": 390,
+        "cpuSlowdown": 4,
+        "latencyMs": 150,
+        "downloadBytesPerSecond": 200000
+      },
+      "metrics": {
+        "lcp": {
+          "ms": 4824,
+          "element": "IMG",
+          "url": "http://127.0.0.1:54514/images/hero.jpg"
+        },
+        "cls": 0,
+        "events": [],
+        "supported": [
+          "element",
+          "event",
+          "first-input",
+          "interaction-contentful-paint",
+          "largest-contentful-paint",
+          "layout-shift",
+          "long-animation-frame",
+          "longtask",
+          "mark",
+          "measure",
+          "navigation",
+          "paint",
+          "resource",
+          "soft-navigation",
+          "visibility-state"
+        ]
+      },
+      "resources": [
+        {
+          "path": "/images/hero.jpg",
+          "type": "link",
+          "transfer": 220013,
+          "encoded": 219713,
+          "decoded": 219713
+        },
+        {
+          "path": "/_next/static/chunks/02hcv2wu833dg.css",
+          "type": "link",
+          "transfer": 45668,
+          "encoded": 45368,
+          "decoded": 45368
+        },
+        {
+          "path": "/_next/static/chunks/0tkao33_fjrox.css",
+          "type": "link",
+          "transfer": 4947,
+          "encoded": 4647,
+          "decoded": 4647
+        },
+        {
+          "path": "/_next/static/chunks/1pcw6gskne7pf.js",
+          "type": "link",
+          "transfer": 5900,
+          "encoded": 5600,
+          "decoded": 5600
+        },
+        {
+          "path": "/_next/static/chunks/1d-3ziz_810o8.js",
+          "type": "script",
+          "transfer": 34822,
+          "encoded": 34522,
+          "decoded": 34522
+        },
+        {
+          "path": "/_next/static/chunks/092r-mewpaf3q.js",
+          "type": "script",
+          "transfer": 229352,
+          "encoded": 229052,
+          "decoded": 229052
+        },
+        {
+          "path": "/_next/static/chunks/3b7v8xei-k6e1.js",
+          "type": "script",
+          "transfer": 164878,
+          "encoded": 164578,
+          "decoded": 164578
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "type": "script",
+          "transfer": 10274,
+          "encoded": 9974,
+          "decoded": 9974
+        },
+        {
+          "path": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "type": "script",
+          "transfer": 14294,
+          "encoded": 13994,
+          "decoded": 13994
+        },
+        {
+          "path": "/_next/static/chunks/2_ybuz0-35-o4.js",
+          "type": "script",
+          "transfer": 26346,
+          "encoded": 26046,
+          "decoded": 26046
+        },
+        {
+          "path": "/_next/static/chunks/22jodwhz-njmq.js",
+          "type": "script",
+          "transfer": 7830,
+          "encoded": 7530,
+          "decoded": 7530
+        },
+        {
+          "path": "/brand/kamadhenu-emblem-small.svg",
+          "type": "img",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/images/couple.jpg",
+          "type": "img",
+          "transfer": 55506,
+          "encoded": 55206,
+          "decoded": 55206
+        },
+        {
+          "path": "/images/wedding.jpg",
+          "type": "img",
+          "transfer": 127870,
+          "encoded": 127570,
+          "decoded": 127570
+        },
+        {
+          "path": "/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/portfolio/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/about/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/contact/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/icon.svg",
+          "type": "other",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 518,
+          "encoded": 218,
+          "decoded": 218
+        },
+        {
+          "path": "/portfolio/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 517,
+          "encoded": 217,
+          "decoded": 217
+        },
+        {
+          "path": "/about/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 512,
+          "encoded": 212,
+          "decoded": 212
+        },
+        {
+          "path": "/contact/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 514,
+          "encoded": 214,
+          "decoded": 214
+        },
+        {
+          "path": "/__next.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 17638,
+          "encoded": 17338,
+          "decoded": 17338
+        },
+        {
+          "path": "/portfolio/__next.portfolio.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 10576,
+          "encoded": 10276,
+          "decoded": 10276
+        },
+        {
+          "path": "/about/__next.about.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 11759,
+          "encoded": 11459,
+          "decoded": 11459
+        },
+        {
+          "path": "/contact/__next.contact.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 8883,
+          "encoded": 8583,
+          "decoded": 8583
+        },
+        {
+          "path": "/_next/static/chunks/179f-_vejxhjg.js",
+          "type": "script",
+          "transfer": 8964,
+          "encoded": 8664,
+          "decoded": 8664
+        },
+        {
+          "path": "/_next/static/chunks/3p4-9ss5bfb3o.js",
+          "type": "script",
+          "transfer": 4792,
+          "encoded": 4492,
+          "decoded": 4492
+        }
+      ],
+      "navigation": [
+        {
+          "transfer": 37639,
+          "encoded": 37339,
+          "domContentLoaded": 3344.399999999907,
+          "load": 5232.199999999953
+        }
+      ]
+    },
+    {
+      "profile": "mobile-lab",
+      "route": "/portfolio/",
+      "configuration": {
+        "width": 390,
+        "cpuSlowdown": 4,
+        "latencyMs": 150,
+        "downloadBytesPerSecond": 200000
+      },
+      "metrics": {
+        "lcp": {
+          "ms": 1692,
+          "element": "H1",
+          "url": ""
+        },
+        "cls": 0,
+        "events": [],
+        "supported": [
+          "element",
+          "event",
+          "first-input",
+          "interaction-contentful-paint",
+          "largest-contentful-paint",
+          "layout-shift",
+          "long-animation-frame",
+          "longtask",
+          "mark",
+          "measure",
+          "navigation",
+          "paint",
+          "resource",
+          "soft-navigation",
+          "visibility-state"
+        ]
+      },
+      "resources": [
+        {
+          "path": "/_next/static/chunks/02hcv2wu833dg.css",
+          "type": "link",
+          "transfer": 45668,
+          "encoded": 45368,
+          "decoded": 45368
+        },
+        {
+          "path": "/_next/static/chunks/1pcw6gskne7pf.js",
+          "type": "link",
+          "transfer": 5900,
+          "encoded": 5600,
+          "decoded": 5600
+        },
+        {
+          "path": "/_next/static/chunks/1d-3ziz_810o8.js",
+          "type": "script",
+          "transfer": 34822,
+          "encoded": 34522,
+          "decoded": 34522
+        },
+        {
+          "path": "/_next/static/chunks/3b7v8xei-k6e1.js",
+          "type": "script",
+          "transfer": 164878,
+          "encoded": 164578,
+          "decoded": 164578
+        },
+        {
+          "path": "/_next/static/chunks/092r-mewpaf3q.js",
+          "type": "script",
+          "transfer": 229352,
+          "encoded": 229052,
+          "decoded": 229052
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "type": "script",
+          "transfer": 10274,
+          "encoded": 9974,
+          "decoded": 9974
+        },
+        {
+          "path": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "type": "script",
+          "transfer": 14294,
+          "encoded": 13994,
+          "decoded": 13994
+        },
+        {
+          "path": "/_next/static/chunks/3p4-9ss5bfb3o.js",
+          "type": "script",
+          "transfer": 4792,
+          "encoded": 4492,
+          "decoded": 4492
+        },
+        {
+          "path": "/_next/static/chunks/2_ybuz0-35-o4.js",
+          "type": "script",
+          "transfer": 26346,
+          "encoded": 26046,
+          "decoded": 26046
+        },
+        {
+          "path": "/brand/kamadhenu-emblem-small.svg",
+          "type": "img",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/images/wedding.jpg",
+          "type": "img",
+          "transfer": 127870,
+          "encoded": 127570,
+          "decoded": 127570
+        },
+        {
+          "path": "/images/couple.jpg",
+          "type": "img",
+          "transfer": 55506,
+          "encoded": 55206,
+          "decoded": 55206
+        },
+        {
+          "path": "/icon.svg",
+          "type": "other",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/contact/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/portfolio/a-quiet-promise/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 518,
+          "encoded": 218,
+          "decoded": 218
+        },
+        {
+          "path": "/contact/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 514,
+          "encoded": 214,
+          "decoded": 214
+        },
+        {
+          "path": "/portfolio/a-quiet-promise/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 617,
+          "encoded": 317,
+          "decoded": 317
+        },
+        {
+          "path": "/_next/static/chunks/0tkao33_fjrox.css",
+          "type": "link",
+          "transfer": 4947,
+          "encoded": 4647,
+          "decoded": 4647
+        },
+        {
+          "path": "/__next.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 17638,
+          "encoded": 17338,
+          "decoded": 17338
+        },
+        {
+          "path": "/contact/__next.contact.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 8883,
+          "encoded": 8583,
+          "decoded": 8583
+        },
+        {
+          "path": "/portfolio/a-quiet-promise/__next.portfolio.$d$slug.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 13341,
+          "encoded": 13041,
+          "decoded": 13041
+        },
+        {
+          "path": "/_next/static/chunks/179f-_vejxhjg.js",
+          "type": "script",
+          "transfer": 8964,
+          "encoded": 8664,
+          "decoded": 8664
+        },
+        {
+          "path": "/_next/static/chunks/2-o1z_0f6oftb.js",
+          "type": "script",
+          "transfer": 1071,
+          "encoded": 771,
+          "decoded": 771
+        },
+        {
+          "path": "/_next/static/chunks/22jodwhz-njmq.js",
+          "type": "script",
+          "transfer": 7830,
+          "encoded": 7530,
+          "decoded": 7530
+        }
+      ],
+      "navigation": [
+        {
+          "transfer": 24548,
+          "encoded": 24248,
+          "domContentLoaded": 1675.3000000000466,
+          "load": 4076.3000000000466
+        }
+      ],
+      "sampledInteractionEvents": [
+        {
+          "name": "keydown",
+          "duration": 104,
+          "interactionId": 8098
+        },
+        {
+          "name": "keypress",
+          "duration": 104,
+          "interactionId": 8098
+        },
+        {
+          "name": "click",
+          "duration": 104,
+          "interactionId": 8098
+        },
+        {
+          "name": "keyup",
+          "duration": 88,
+          "interactionId": 8098
+        }
+      ]
+    },
+    {
+      "profile": "mobile-lab",
+      "route": "/contact/",
+      "configuration": {
+        "width": 390,
+        "cpuSlowdown": 4,
+        "latencyMs": 150,
+        "downloadBytesPerSecond": 200000
+      },
+      "metrics": {
+        "lcp": {
+          "ms": 1668,
+          "element": "H1",
+          "url": ""
+        },
+        "cls": 0,
+        "events": [],
+        "supported": [
+          "element",
+          "event",
+          "first-input",
+          "interaction-contentful-paint",
+          "largest-contentful-paint",
+          "layout-shift",
+          "long-animation-frame",
+          "longtask",
+          "mark",
+          "measure",
+          "navigation",
+          "paint",
+          "resource",
+          "soft-navigation",
+          "visibility-state"
+        ]
+      },
+      "resources": [
+        {
+          "path": "/_next/static/chunks/02hcv2wu833dg.css",
+          "type": "link",
+          "transfer": 45668,
+          "encoded": 45368,
+          "decoded": 45368
+        },
+        {
+          "path": "/_next/static/chunks/1pcw6gskne7pf.js",
+          "type": "link",
+          "transfer": 5900,
+          "encoded": 5600,
+          "decoded": 5600
+        },
+        {
+          "path": "/_next/static/chunks/1d-3ziz_810o8.js",
+          "type": "script",
+          "transfer": 34822,
+          "encoded": 34522,
+          "decoded": 34522
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "type": "script",
+          "transfer": 10274,
+          "encoded": 9974,
+          "decoded": 9974
+        },
+        {
+          "path": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "type": "script",
+          "transfer": 14294,
+          "encoded": 13994,
+          "decoded": 13994
+        },
+        {
+          "path": "/_next/static/chunks/3b7v8xei-k6e1.js",
+          "type": "script",
+          "transfer": 164878,
+          "encoded": 164578,
+          "decoded": 164578
+        },
+        {
+          "path": "/_next/static/chunks/092r-mewpaf3q.js",
+          "type": "script",
+          "transfer": 229352,
+          "encoded": 229052,
+          "decoded": 229052
+        },
+        {
+          "path": "/_next/static/chunks/2_ybuz0-35-o4.js",
+          "type": "script",
+          "transfer": 26346,
+          "encoded": 26046,
+          "decoded": 26046
+        },
+        {
+          "path": "/_next/static/chunks/179f-_vejxhjg.js",
+          "type": "script",
+          "transfer": 8964,
+          "encoded": 8664,
+          "decoded": 8664
+        },
+        {
+          "path": "/brand/kamadhenu-emblem-small.svg",
+          "type": "img",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/brand/kamadhenu-emblem.svg",
+          "type": "img",
+          "transfer": 2503,
+          "encoded": 2203,
+          "decoded": 2203
+        },
+        {
+          "path": "/icon.svg",
+          "type": "other",
+          "transfer": 1495,
+          "encoded": 1195,
+          "decoded": 1195
+        },
+        {
+          "path": "/",
+          "type": "fetch",
+          "transfer": 300,
+          "encoded": 0,
+          "decoded": 0
+        },
+        {
+          "path": "/__next._tree.txt",
+          "type": "fetch",
+          "transfer": 518,
+          "encoded": 218,
+          "decoded": 218
+        },
+        {
+          "path": "/_next/static/chunks/0tkao33_fjrox.css",
+          "type": "link",
+          "transfer": 4947,
+          "encoded": 4647,
+          "decoded": 4647
+        },
+        {
+          "path": "/__next.__PAGE__.txt",
+          "type": "fetch",
+          "transfer": 17638,
+          "encoded": 17338,
+          "decoded": 17338
+        },
+        {
+          "path": "/_next/static/chunks/22jodwhz-njmq.js",
+          "type": "script",
+          "transfer": 7830,
+          "encoded": 7530,
+          "decoded": 7530
+        }
+      ],
+      "navigation": [
+        {
+          "transfer": 18882,
+          "encoded": 18582,
+          "domContentLoaded": 1650,
+          "load": 3369.100000000093
+        }
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "profile": "desktop",
+      "route": "/",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Stories beyondthe frame."
+        },
+        {
+          "level": 2,
+          "text": "Room for two.A world of feeling."
+        },
+        {
+          "level": 3,
+          "text": "Where we begin"
+        },
+        {
+          "level": 3,
+          "text": "A quiet promise"
+        },
+        {
+          "level": 2,
+          "text": "Not just how it looked.How it felt."
+        },
+        {
+          "level": 2,
+          "text": "It begins withhow we see."
+        },
+        {
+          "level": 2,
+          "text": "Your story.Our canvas."
+        },
+        {
+          "level": 3,
+          "text": "Pre-wedding"
+        },
+        {
+          "level": 3,
+          "text": "Weddings"
+        },
+        {
+          "level": 3,
+          "text": "Cinematic films"
+        },
+        {
+          "level": 2,
+          "text": "Beautiful photographs beginwith real connection."
+        },
+        {
+          "level": 2,
+          "text": "Let’s makesomething timeless."
+        },
+        {
+          "level": 3,
+          "text": "A conversation is a good place to begin."
+        }
+      ],
+      "skips": [],
+      "unnamed": [],
+      "duplicateIds": [],
+      "unsafeBlank": 0,
+      "smallTargets": [
+        {
+          "text": "asset credits",
+          "width": 56.140625,
+          "height": 11
+        }
+      ],
+      "missingLabels": [],
+      "hiddenFocusable": 0,
+      "axNodeCount": 444,
+      "axUnnamedControls": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/portfolio/",
+      "headings": [
+        {
+          "level": 1,
+          "text": "A feeling.Forever framed."
+        },
+        {
+          "level": 2,
+          "text": "A quiet promise"
+        },
+        {
+          "level": 2,
+          "text": "Where we begin"
+        }
+      ],
+      "skips": [],
+      "unnamed": [],
+      "duplicateIds": [],
+      "unsafeBlank": 0,
+      "smallTargets": [
+        {
+          "text": "asset credits",
+          "width": 56.140625,
+          "height": 11
+        }
+      ],
+      "missingLabels": [],
+      "hiddenFocusable": 0,
+      "axNodeCount": 248,
+      "axUnnamedControls": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/contact/",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Bring your story.We’ll find the light."
+        },
+        {
+          "level": 2,
+          "text": "First, a conversation."
+        },
+        {
+          "level": 2,
+          "text": "Studio contact configuration needed."
+        }
+      ],
+      "skips": [],
+      "unnamed": [],
+      "duplicateIds": [],
+      "unsafeBlank": 0,
+      "smallTargets": [
+        {
+          "text": "asset credits",
+          "width": 56.140625,
+          "height": 11
+        }
+      ],
+      "missingLabels": [],
+      "hiddenFocusable": 0,
+      "axNodeCount": 256,
+      "axUnnamedControls": []
+    },
+    {
+      "profile": "mobile-lab",
+      "route": "/",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Stories beyondthe frame."
+        },
+        {
+          "level": 2,
+          "text": "Room for two.A world of feeling."
+        },
+        {
+          "level": 3,
+          "text": "Where we begin"
+        },
+        {
+          "level": 3,
+          "text": "A quiet promise"
+        },
+        {
+          "level": 2,
+          "text": "Not just how it looked.How it felt."
+        },
+        {
+          "level": 2,
+          "text": "It begins withhow we see."
+        },
+        {
+          "level": 2,
+          "text": "Your story.Our canvas."
+        },
+        {
+          "level": 3,
+          "text": "Pre-wedding"
+        },
+        {
+          "level": 3,
+          "text": "Weddings"
+        },
+        {
+          "level": 3,
+          "text": "Cinematic films"
+        },
+        {
+          "level": 2,
+          "text": "Beautiful photographs beginwith real connection."
+        },
+        {
+          "level": 2,
+          "text": "Let’s makesomething timeless."
+        },
+        {
+          "level": 3,
+          "text": "A conversation is a good place to begin."
+        }
+      ],
+      "skips": [],
+      "unnamed": [],
+      "duplicateIds": [],
+      "unsafeBlank": 0,
+      "smallTargets": [
+        {
+          "text": "asset credits",
+          "width": 56.140625,
+          "height": 11
+        }
+      ],
+      "missingLabels": [],
+      "hiddenFocusable": 0,
+      "axNodeCount": 429,
+      "axUnnamedControls": []
+    },
+    {
+      "profile": "mobile-lab",
+      "route": "/portfolio/",
+      "headings": [
+        {
+          "level": 1,
+          "text": "A feeling.Forever framed."
+        },
+        {
+          "level": 2,
+          "text": "A quiet promise"
+        },
+        {
+          "level": 2,
+          "text": "Where we begin"
+        }
+      ],
+      "skips": [],
+      "unnamed": [],
+      "duplicateIds": [],
+      "unsafeBlank": 0,
+      "smallTargets": [
+        {
+          "text": "asset credits",
+          "width": 56.140625,
+          "height": 11
+        }
+      ],
+      "missingLabels": [],
+      "hiddenFocusable": 0,
+      "axNodeCount": 242,
+      "axUnnamedControls": []
+    },
+    {
+      "profile": "mobile-lab",
+      "route": "/contact/",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Bring your story.We’ll find the light."
+        },
+        {
+          "level": 2,
+          "text": "First, a conversation."
+        },
+        {
+          "level": 2,
+          "text": "Studio contact configuration needed."
+        }
+      ],
+      "skips": [],
+      "unnamed": [],
+      "duplicateIds": [],
+      "unsafeBlank": 0,
+      "smallTargets": [
+        {
+          "text": "asset credits",
+          "width": 56.140625,
+          "height": 11
+        }
+      ],
+      "missingLabels": [],
+      "hiddenFocusable": 0,
+      "axNodeCount": 253,
+      "axUnnamedControls": []
+    }
+  ],
+  "console": []
+}

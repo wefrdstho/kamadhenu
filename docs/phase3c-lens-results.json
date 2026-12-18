@@ -1,0 +1,46 @@
+{
+  "renderer": "Headless Chrome, explicitly forced ANGLE SwiftShader software rendering",
+  "measurements": {
+    "activationToReadyMs": 729,
+    "optionalRuntimeScripts": [
+      {
+        "path": "/_next/static/chunks/0p5txjyp7sjxy.js",
+        "encodedBytes": 3791,
+        "transferBytes": 4091
+      },
+      {
+        "path": "/_next/static/chunks/23gmh1-vg8sw8.js",
+        "encodedBytes": 931152,
+        "transferBytes": 931452
+      },
+      {
+        "path": "/_next/static/chunks/179f-_vejxhjg.js",
+        "encodedBytes": 8664,
+        "transferBytes": 8964
+      }
+    ],
+    "optionalRuntimeGzipBytes": 250063,
+    "sceneEngineEncodedBytes": 931152,
+    "sceneEngineGzipBytes": 245288,
+    "optionalRuntimeEncodedBytes": 943607,
+    "idleFramesOver700ms": 0,
+    "sceneCounters": {
+      "frames": 97,
+      "progress": 0.00018424560790106822,
+      "rotationX": -0.10619999943019648,
+      "rotationY": -0.2949516919380508,
+      "drawCalls": 39,
+      "triangles": 16420,
+      "geometries": 27,
+      "textures": 3,
+      "active": true,
+      "quality": "desktop"
+    },
+    "profileWallDurationMs": 1485.3806000000004,
+    "profileTaskDurationMs": 78.69499999999996,
+    "profileScriptDurationMs": 39.00500000000001,
+    "traceEvents": 587,
+    "observedLayoutShift": 0
+  },
+  "status": "passed"
+}

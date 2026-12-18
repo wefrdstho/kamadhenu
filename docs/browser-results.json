@@ -1,0 +1,59 @@
+{
+  "results": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "missingAnchors": [],
+      "h1Count": 1,
+      "title": "Kamadhenu Photography Studio — Design Demo",
+      "noindex": "noindex, nofollow",
+      "menuVisible": false,
+      "reducedMotion": true
+    },
+    {
+      "name": "mobile",
+      "width": 391,
+      "overflow": false,
+      "brokenImages": [],
+      "missingAnchors": [],
+      "h1Count": 1,
+      "title": "Kamadhenu Photography Studio — Design Demo",
+      "noindex": "noindex, nofollow",
+      "menuVisible": true,
+      "menuOpens": true,
+      "escapeClosesAndRestoresFocus": true,
+      "linkClosesMenu": true,
+      "reducedMotion": true
+    },
+    {
+      "name": "narrow",
+      "width": 321,
+      "overflow": false,
+      "brokenImages": [],
+      "missingAnchors": [],
+      "h1Count": 1,
+      "title": "Kamadhenu Photography Studio — Design Demo",
+      "noindex": "noindex, nofollow",
+      "menuVisible": true,
+      "menuOpens": true,
+      "escapeClosesAndRestoresFocus": true,
+      "linkClosesMenu": true,
+      "reducedMotion": true
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "overflow": false,
+      "brokenImages": [],
+      "missingAnchors": [],
+      "h1Count": 1,
+      "title": "Kamadhenu Photography Studio — Design Demo",
+      "noindex": "noindex, nofollow",
+      "menuVisible": false,
+      "reducedMotion": true
+    }
+  ],
+  "runtimeErrors": []
+}

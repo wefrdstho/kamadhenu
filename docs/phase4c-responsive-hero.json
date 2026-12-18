@@ -1,0 +1,35 @@
+[
+  {
+    "width": 390,
+    "dpr": 1,
+    "expected": "hero-900.webp",
+    "src": "http://127.0.0.1:63105/images/hero-900.webp",
+    "priority": "high",
+    "box": {
+      "width": 375,
+      "height": 460
+    }
+  },
+  {
+    "width": 390,
+    "dpr": 2,
+    "expected": "hero.webp",
+    "src": "http://127.0.0.1:63105/images/hero.webp",
+    "priority": "high",
+    "box": {
+      "width": 375,
+      "height": 460
+    }
+  },
+  {
+    "width": 1440,
+    "dpr": 1,
+    "expected": "hero.webp",
+    "src": "http://127.0.0.1:63105/images/hero.webp",
+    "priority": "high",
+    "box": {
+      "width": 1266.625,
+      "height": 676.796875
+    }
+  }
+]
